@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "/Users/amritaojha/projects/genai-platform/backend/venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.extraPaths": [
+    "./backend"
+  ]
+}
